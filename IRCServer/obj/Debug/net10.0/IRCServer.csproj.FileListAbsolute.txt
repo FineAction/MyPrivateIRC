@@ -1,0 +1,14 @@
+C:\Users\deler\source\repos\IRCServer\IRCServer\bin\Debug\net10.0\IRCServer.exe
+C:\Users\deler\source\repos\IRCServer\IRCServer\bin\Debug\net10.0\IRCServer.deps.json
+C:\Users\deler\source\repos\IRCServer\IRCServer\bin\Debug\net10.0\IRCServer.runtimeconfig.json
+C:\Users\deler\source\repos\IRCServer\IRCServer\bin\Debug\net10.0\IRCServer.dll
+C:\Users\deler\source\repos\IRCServer\IRCServer\bin\Debug\net10.0\IRCServer.pdb
+C:\Users\deler\source\repos\IRCServer\IRCServer\obj\Debug\net10.0\IRCServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\deler\source\repos\IRCServer\IRCServer\obj\Debug\net10.0\IRCServer.AssemblyInfoInputs.cache
+C:\Users\deler\source\repos\IRCServer\IRCServer\obj\Debug\net10.0\IRCServer.AssemblyInfo.cs
+C:\Users\deler\source\repos\IRCServer\IRCServer\obj\Debug\net10.0\IRCServer.csproj.CoreCompileInputs.cache
+C:\Users\deler\source\repos\IRCServer\IRCServer\obj\Debug\net10.0\IRCServer.dll
+C:\Users\deler\source\repos\IRCServer\IRCServer\obj\Debug\net10.0\refint\IRCServer.dll
+C:\Users\deler\source\repos\IRCServer\IRCServer\obj\Debug\net10.0\IRCServer.pdb
+C:\Users\deler\source\repos\IRCServer\IRCServer\obj\Debug\net10.0\IRCServer.genruntimeconfig.cache
+C:\Users\deler\source\repos\IRCServer\IRCServer\obj\Debug\net10.0\ref\IRCServer.dll
